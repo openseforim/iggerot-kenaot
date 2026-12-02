@@ -112,8 +112,13 @@ def check(ref, he):
     vt = verse(b, c, v).split()
     hw = norm(he)
     run, _ = score(vt, hw)
-    stems = {strip_prefix(w)[:3] for w in hw if len(strip_prefix(w)) >= 3}
-    shared = len({w for w in map(strip_prefix, vt) if len(w) >= 3 and w not in STOP and w[:3] in stems})
+
+    def skel(w):  # prefix off, then ו and י off (plene / defective spelling), first three letters
+        w = strip_prefix(w)
+        return re.sub("[וי]", "", w)[:3] if len(w) >= 3 and w not in STOP else None
+
+    stems = {s for s in map(skel, hw) if s and len(s) >= 2}
+    shared = len({s for s in map(skel, vt) if s and len(s) >= 2 and s in stems})
     return run, shared, " ".join(vt)
 
 
