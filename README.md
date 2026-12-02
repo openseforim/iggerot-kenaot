@@ -39,5 +39,6 @@ Paragraph numbers (§) are 0-based indexes of the Sefaria text (§52 = Sefaria "
 
 ## Licence
 
-Translation and notes: CC BY-SA 4.0 (`LICENSE`). The Hebrew text is in the public domain. Translation by Claude
-(Anthropic), directed and reviewed by Ezra Brand.
+Translation and notes: CC BY-SA 4.0 (`LICENSE`). The Hebrew text is in the public domain. Translation by Gemini 4
+Argon (Google), from a brief by Claude (Anthropic), with the checks and the review of references by Claude; directed
+by Ezra Brand.
