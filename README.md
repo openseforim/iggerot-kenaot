@@ -11,7 +11,7 @@ Leipzig 1859). An Open Seforim reader with the Hebrew and an open English transl
 | Research: existing translations, source text | done: `research/SUMMARY.md`, `research/iggerot_kenaot_translations.csv` |
 | Units (160 paragraphs → 169 pieces → 45 units, one letter per unit) | done: `data/units.json` |
 | Model test (4 models, 4 units, against a reference translation) | done: `PLAN.md`, `data/test/` |
-| Draft translation (Gemini 4 Argon via OpenRouter) | running |
+| Draft translation (Gemini 4 Argon via OpenRouter, $5.19) | done, **not reviewed**: `data/work/uNN.json` (642 rows, 455 ⚠ notes, 2,602 verse references, 319 flagged for review) |
 | Review of the draft (allusions, letter errors, names) | not started |
 | Reader (Open Seforim) | not started |
 

@@ -2,5 +2,6 @@ __pycache__/
 logs/
 # OCR of the whole IA scan (1.8 MB, reproducible from archive.org ovetsteshuvothar008800)
 research/ia_pages.json
-# model outputs: model tests, and the draft translation until the owner has reviewed it
-data/work/
+# model tests and the raw API responses (the unit files data/work/uNN.json are tracked)
+data/work/test/
+data/work/response_*.json
