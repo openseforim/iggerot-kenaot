@@ -33,6 +33,8 @@ class _Scan:  # the archive.org page index is the leaf (file number of the scan)
 
 
 SCAN = _Scan()
+# Sefaria's segments are 1-based: our § 52 = Iggeret Kanaut 53
+SEFARIA = "https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut"
 # English subtitles and dates of the letters (by letter number, 1-based as in LETTERS)
 ABOUT = {
     1: "The compiler's heading and account of the outbreak at Montpellier, the French ban, and the counter-bans of Provence, Catalonia and Aragon",
@@ -154,6 +156,9 @@ def letter_page(li, a, b, title, rows, marks, row_leaf, nletters):
             f'<a class="scanlink" href="{SCAN.format(lf)}" title="Leipzig 1859, part 3, f. {folio(lf)}: '
             f'{"the page begins in this row" if lf in marks.get(g, []) else "the page this letter begins on"}">'
             f'f. {folio(lf)}</a>' for lf in here)
+        if ri == 1 or para != int(re.match(r"\d+", rows[ri - 2]["piece"]).group()):  # a paragraph of Sefaria begins
+            mark += (f'<a class="sefaria" href="{SEFARIA}.{para + 1}" title="This paragraph on Sefaria '
+                     f'(Iggeret Kanaut {para + 1})" target="_blank" rel="noopener">Sefaria {para + 1}</a>')
         label = f"row {ri}, § {para}, f. {folio(row_leaf[g])}"
         out.append(f'<div class="row" id="l{ri}" data-label="{e(label)}"><a class="ln" href="#l{ri}">{ri}</a>'
                    f'<p class="en">{mark}{fmt_en(r["en"], renum)}</p>'
@@ -170,12 +175,14 @@ def letter_page(li, a, b, title, rows, marks, row_leaf, nletters):
 <nav class="crumb" aria-label="Letters"><span><a href="index.html">All letters</a> · {li} of {nletters}</span>{pn}</nav>
 <h1>{e(title)}</h1>
 <p class="sub">{fmt_en(ABOUT[li], {})}</p>
-<p class="srclink"><a href="{SCAN.format(l1)}">Leipzig 1859, part 3, ff. {f1}{'–' + f2 if f2 != f1 else ''}, on archive.org ↗</a></p>
+<p class="srclink"><a href="{SCAN.format(l1)}">Leipzig 1859, part 3, ff. {f1}{'–' + f2 if f2 != f1 else ''}, on archive.org ↗</a>
+· <a href="{SEFARIA}.{a + 1}-{b + 1}?lang=he">Iggeret Kanaut {a + 1}–{b + 1} on Sefaria ↗</a></p>
 <details class="about"><summary>About this text</summary>
 <p class="meta">{len(rows)} rows (§ {a}–{b} of the Sefaria text). One row is one or a few sentences.
 References in <span class="ref">[gray brackets]</span> identify biblical and rabbinic phrases; the biblical ones were
 checked by script against the Hebrew Bible. <a class="warn" href="#notes">⚠</a> marks a doubtful reading of the
 Hebrew, a probable printing or copying error, a pun or an unresolved abbreviation, explained at the end of the page.
+A <b>Sefaria</b> mark opens the same paragraph on Sefaria (the source of the Hebrew text here).
 An <b>f.</b> mark stands in the row where a page of the print begins, and opens the scan of that page; the
 Scan button shows it beside the text. (The page starts were found from the archive.org OCR of the scan, and are exact
 to about one row.)</p>
