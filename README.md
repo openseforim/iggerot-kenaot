@@ -11,9 +11,9 @@ Leipzig 1859). An Open Seforim reader with the Hebrew and an open English transl
 | Research: existing translations, source text | done: `research/SUMMARY.md`, `research/iggerot_kenaot_translations.csv` |
 | Units (160 paragraphs → 169 pieces → 45 units, one letter per unit) | done: `data/units.json` |
 | Model test (4 models, 4 units, against a reference translation) | done: `PLAN.md`, `data/test/` |
-| Draft translation (Gemini 4 Argon via OpenRouter, $5.19) | done, **not reviewed**: `data/work/uNN.json` (642 rows, 455 ⚠ notes, 2,602 verse references, 319 flagged for review) |
-| Review of the draft (allusions, letter errors, names) | not started |
-| Reader (Open Seforim) | not started |
+| Translation (Gemini 4 Argon via OpenRouter, $5.19) | done, not yet read by the owner: `data/work/uNN.json` (642 rows, 455 ⚠ notes, 2,602 verse references, 319 flagged for review) |
+| Review of the references (226 loose matches read; 27 removed, 6 corrected) and of names | done |
+| Reader (Open Seforim): 21 pages, one per letter, folio links to the scan | done: https://openseforim.org/iggerot-kenaot/ |
 
 No open translation of the collection exists. Parts are translated in copyrighted works: F. Rosner (2000) for
 Abraham Maimonides' *Milhamot ha-Shem* (§74–§104), C. B. Chavel (1978) for Nahmanides' letter to the French rabbis
@@ -33,6 +33,7 @@ Abraham Maimonides' *Milhamot ha-Shem* (§74–§104), C. B. Chavel (1978) for N
 - `scripts/BRIEF.md`: the translation brief. `scripts/or_translate.py`: OpenRouter runner with checks.
 - `scripts/tanakh.py`: verse lookup on the Sefaria Tanakh (local copy). `scripts/score_tests.py`: test scoring.
 - `data/test/reference.md`: reference translation of three test letters.
+- `scripts/build_site.py`: builds `docs/` (the reader) and runs the Open Seforim post-build.
 
 Paragraph numbers (§) are 0-based indexes of the Sefaria text (§52 = Sefaria "Iggeret Kanaut 53").
 

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Iggerot Kena'ot, Letters of Zeal: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "The letters, bans and poems of the controversy over Maimonides' Guide of the Perplexed, with an English translation sentence by sentence. Row-aligned Hebrew and English; biblical references checked against the Hebrew Bible."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/iggerot-kenaot/"
+repository-code: "https://github.com/openseforim/iggerot-kenaot"
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"
