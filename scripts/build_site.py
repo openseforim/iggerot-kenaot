@@ -111,24 +111,50 @@ def load_rows():
     for u in units:
         o = json.loads((ROOT / "data" / "work" / f"u{u['unit']:02d}.json").read_text(encoding="utf-8"))
         rows += o["rows"]
+    for g, r in enumerate(rows):
+        r["_g"] = g
     return rows
 
 
-def letter_page(li, a, b, title, rows, leaves, nletters):
-    out, notes, k, shown = [], [], 0, None
+def page_marks(nrows):
+    """data/page_starts.json (scripts/page_starts.py): the row where each page of the print starts.
+    Returns {global row: [leaves starting in it]} and the leaf of every row (the page its start is on)."""
+    ps = {int(k): v[2] for k, v in json.loads((ROOT / "data" / "page_starts.json").read_text(encoding="utf-8")).items()}
+    marks = {}
+    for leaf, g in sorted(ps.items()):
+        marks.setdefault(g, []).append(leaf)
+    row_leaf, cur = [], 257
+    for g in range(nrows):
+        cur = max([cur] + marks.get(g, []))
+        row_leaf.append(cur)
+    return marks, row_leaf
+
+
+def letter_page(li, a, b, title, rows, marks, row_leaf, nletters):
+    out, notes, k = [], [], 0
+    marks = {g: list(v) for g, v in marks.items()}
+    head = [r["_g"] for r in rows[:2]]
+    early = [(g, lf) for g in head[1:] for lf in marks.get(g, [])]
+    if early and not marks.get(head[0]) and len(rows[0]["he"]) < 120:  # a heading stands on the page that follows
+        g, lf = early[0]
+        marks[g].remove(lf)
+        marks[head[0]] = [lf]
     for ri, r in enumerate(rows, 1):
         para = int(re.match(r"\d+", r["piece"]).group())
+        g = r["_g"]
         renum = {}
         for nt in r["notes"]:
             k += 1
             renum[nt["n"]] = k
             notes.append((k, nt))
-        mark = ""
-        if leaves[para] != shown:
-            shown = leaves[para]
-            mark = (f'<a class="scanlink" href="{SCAN.format(shown)}" title="Leipzig 1859, part 3: scan of the folio '
-                    f'where § {para} begins">f. {folio(shown)}</a>')
-        label = f"row {ri}, § {para}, f. {folio(leaves[para])}"
+        here = list(marks.get(g, []))
+        if ri == 1 and not here:  # the letter's first row: the page it is on
+            here = [row_leaf[g]]
+        mark = "".join(
+            f'<a class="scanlink" href="{SCAN.format(lf)}" title="Leipzig 1859, part 3, f. {folio(lf)}: '
+            f'{"the page begins in this row" if lf in marks.get(g, []) else "the page this letter begins on"}">'
+            f'f. {folio(lf)}</a>' for lf in here)
+        label = f"row {ri}, § {para}, f. {folio(row_leaf[g])}"
         out.append(f'<div class="row" id="l{ri}" data-label="{e(label)}"><a class="ln" href="#l{ri}">{ri}</a>'
                    f'<p class="en">{mark}{fmt_en(r["en"], renum)}</p>'
                    f'<p class="he" lang="he" dir="rtl">{e(r["he"], quote=False)}</p></div>')
@@ -138,18 +164,21 @@ def letter_page(li, a, b, title, rows, leaves, nletters):
     prev = f'<a href="letter-{li - 1:02d}.html" rel="prev">← {li - 1}</a>' if li > 1 else ""
     nxt = f'<a href="letter-{li + 1:02d}.html" rel="next">{li + 1} →</a>' if li < nletters else ""
     pn = f'<span class="pn">{prev}{nxt}</span>'
-    f1, f2 = folio(leaves[a]), folio(leaves[b])
+    l1, l2 = row_leaf[rows[0]["_g"]], row_leaf[rows[-1]["_g"]]
+    f1, f2 = folio(l1), folio(l2)
     page = HEAD.format(title=f"{e(title)} — Iggerot Kena'ot") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Letters"><span><a href="index.html">All letters</a> · {li} of {nletters}</span>{pn}</nav>
 <h1>{e(title)}</h1>
 <p class="sub">{fmt_en(ABOUT[li], {})}</p>
-<p class="srclink"><a href="{SCAN.format(leaves[a])}">Leipzig 1859, part 3, ff. {f1}{'–' + f2 if f2 != f1 else ''}, on archive.org ↗</a></p>
+<p class="srclink"><a href="{SCAN.format(l1)}">Leipzig 1859, part 3, ff. {f1}{'–' + f2 if f2 != f1 else ''}, on archive.org ↗</a></p>
 <details class="about"><summary>About this text</summary>
 <p class="meta">{len(rows)} rows (§ {a}–{b} of the Sefaria text). One row is one or a few sentences.
 References in <span class="ref">[gray brackets]</span> identify biblical and rabbinic phrases; the biblical ones were
 checked by script against the Hebrew Bible. <a class="warn" href="#notes">⚠</a> marks a doubtful reading of the
 Hebrew, a probable printing or copying error, a pun or an unresolved abbreviation, explained at the end of the page.
-The <b>f.</b> links open the scan of the folio where a paragraph begins.</p>
+An <b>f.</b> mark stands in the row where a page of the print begins, and opens the scan of that page; the
+Scan button shows it beside the text. (The page starts were found from the archive.org OCR of the scan, and are exact
+to about one row.)</p>
 </details>
 </header>
 <main>
@@ -245,11 +274,11 @@ def work_json(counts):
 def main():
     DOCS.mkdir(exist_ok=True)
     rows = load_rows()
-    leaves = para_leaves()
+    marks, row_leaf = page_marks(len(rows))
     counts = {}
     for li, (a, b, title) in enumerate(LETTERS, 1):
         mine = [r for r in rows if a <= int(re.match(r"\d+", r["piece"]).group()) <= b]
-        counts[li] = letter_page(li, a, b, title, mine, leaves, len(LETTERS))
+        counts[li] = letter_page(li, a, b, title, mine, marks, row_leaf, len(LETTERS))
     assert sum(c[0] for c in counts.values()) == len(rows), "rows lost between letters"
     index_page(counts)
     work_json(counts)
