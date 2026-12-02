@@ -1,8 +1,10 @@
 # *Iggerot Kena'ot* (אגרות קנאות), Letters of Zeal
 
+**Read it online: <https://openseforim.org/iggerot-kenaot/>**
+
 The letters of the controversy over Maimonides' *Guide of the Perplexed* and *Book of Knowledge* (1230s, with later
 pieces from about 1290), as printed in *Kovetz Teshuvot ha-Rambam ve-Iggerotav*, part 3 (ed. A. Lichtenberg,
-Leipzig 1859). An Open Seforim reader with the Hebrew and an open English translation is in preparation.
+Leipzig 1859). The Open Seforim reader gives the Hebrew with an open English translation.
 
 ## Status (02-Dec-2026)
 
