@@ -1,0 +1,42 @@
+# *Iggerot Kena'ot* (אגרות קנאות), Letters of Zeal
+
+The letters of the controversy over Maimonides' *Guide of the Perplexed* and *Book of Knowledge* (1230s, with later
+pieces from about 1290), as printed in *Kovetz Teshuvot ha-Rambam ve-Iggerotav*, part 3 (ed. A. Lichtenberg,
+Leipzig 1859). An Open Seforim reader with the Hebrew and an open English translation is in preparation.
+
+## Status (02-Dec-2026)
+
+| Step | State |
+|---|---|
+| Research: existing translations, source text | done: `research/SUMMARY.md`, `research/iggerot_kenaot_translations.csv` |
+| Units (160 paragraphs → 169 pieces → 45 units, one letter per unit) | done: `data/units.json` |
+| Model test (4 models, 4 units, against a reference translation) | done: `PLAN.md`, `data/test/` |
+| Draft translation (Gemini 4 Argon via OpenRouter) | running |
+| Review of the draft (allusions, letter errors, names) | not started |
+| Reader (Open Seforim) | not started |
+
+No open translation of the collection exists. Parts are translated in copyrighted works: F. Rosner (2000) for
+Abraham Maimonides' *Milhamot ha-Shem* (§74–§104), C. B. Chavel (1978) for Nahmanides' letter to the French rabbis
+(§53–§56), and probably J. Adler (1996) for the Kimhi–Alfakhar letters (§5–§22).
+
+## Sources
+
+- Hebrew: Sefaria, *Iggerot HaRambam, Iggeret Kanaut*, version "Kobetz Teshuvot HaRambam, 1859" (Public Domain),
+  read from Sefaria's public export.
+- Scan used for checks: Internet Archive [`ovetsteshuvothar008800`](https://archive.org/details/ovetsteshuvothar008800)
+  (University of Toronto copy), part 3 on leaves 257–304. The Sefaria text has the same order and is complete; its
+  §52 heading reads אגרת הרמב"ם where the print has אגרת הרמב"ן.
+
+## Layout
+
+- `scripts/make_units.py`: Sefaria JSON → `data/he/pieces.json`, `data/units.json`.
+- `scripts/BRIEF.md`: the translation brief. `scripts/or_translate.py`: OpenRouter runner with checks.
+- `scripts/tanakh.py`: verse lookup on the Sefaria Tanakh (local copy). `scripts/score_tests.py`: test scoring.
+- `data/test/reference.md`: reference translation of three test letters.
+
+Paragraph numbers (§) are 0-based indexes of the Sefaria text (§52 = Sefaria "Iggeret Kanaut 53").
+
+## Licence
+
+Translation and notes: CC BY-SA 4.0 (`LICENSE`). The Hebrew text is in the public domain. Translation by Claude
+(Anthropic), directed and reviewed by Ezra Brand.
