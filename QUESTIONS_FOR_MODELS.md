@@ -45,10 +45,10 @@ the question when you refer to it, and keep the question id (e.g. **L17-4**: let
 ## Contents
 
 - **A. Readings: words of the transcription that look wrong or are unclear** (53 questions)
-- **B. Sources: allusions and quotations we could not pin down** (8 questions)
-- **C. Identifications: people, places, titles, abbreviations, dates** (8 questions)
-- **D. Sense: phrases whose meaning, construction or word play is uncertain** (2 questions)
-- **E. Corrections of the transcription to check on the scan** (180 items, a table)
+- **B. Sources: allusions and quotations we could not pin down** (7 questions)
+- **C. Identifications: people, places, titles, abbreviations, dates** (7 questions)
+- **D. Sense: phrases whose meaning, construction or word play is uncertain** (0 questions)
+- **E. Corrections of the transcription to check on the scan** (179 items, a table)
 
 
 ## A. Readings: words of the transcription that look wrong or are unclear
@@ -503,28 +503,18 @@ the question when you refer to it, and keep the question id (e.g. **L17-4**: let
 
 - **Hebrew:** ומדרש העם מקצה
 - **Our English:** …aliel, and from Nahaliel to Bamoth, and from Bamoth to the valley" [cf. Numbers 21:18-20], up to "Every valley shall be lifted up" [cf. Isaiah 40:4], and the Midrash on "the people from every quarter" [cf. Genesis 19:4].⚠39
-- **Our note now:** Perhaps an allusion to a midrashic interpretation of מקצה העם ('from the lowest of the people', I Kings 12:31 or Ezekiel 33:2) or Genesis 19:4, warning against arrogance.
+- **Our note now:** The exposition of Numbers 21:18–20 in b. Eruvin 54a ends with Isaiah 40:4, hence 'up to "every valley shall be lifted up"'. The wording העם מקצה is that of Genesis 19:4 (כל העם מקצה); the second midrash is not identified.
 - **Links:** [reader](https://openseforim.org/iggerot-kenaot/letter-16.html#l63) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.63) · [scan, f. 13a](https://archive.org/details/ovetsteshuvothar008800/page/n280/mode/1up)
 
 
-### Letter 17: Hillel of Verona to Isaac the physician
-
-#### L17-8 (row 7, Sefaria 69, f. 13b)
-
-- **Hebrew:** בצואר עתק
-- **Our English:** And now recently there came here a merchant, a man with an arrogant neck⚠8 [cf. Job 15:26], and he greeted me warmly by word of mouth on your behalf, and told me that you had given him…
-- **Our note now:** From Job 15:26, where it means 'with a stiff/haughty neck'; here perhaps used in the sense of a man of standing or wealth (cf. Proverbs 8:18, הון עתק).
-- **Links:** [reader](https://openseforim.org/iggerot-kenaot/letter-17.html#l7) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.69) · [scan, f. 13b](https://archive.org/details/ovetsteshuvothar008800/page/n281/mode/1up)
-
-#### L17-21 (row 19, Sefaria 71, f. 14a)
-
-- **Hebrew:** המשולחים
-- **Our English:** Those unbridled⚠21 scholars did not examine the books closely, but lent an ear to those speakers and finalized their decree to d…
-- **Our note now:** Literally "sent forth" or "left to themselves" (cf. Proverbs 29:15, Isaiah 16:2), meaning reckless or unrestrained; or perhaps referring to the scholars sent as emissaries.
-- **Links:** [reader](https://openseforim.org/iggerot-kenaot/letter-17.html#l19) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.71) · [scan, f. 14a](https://archive.org/details/ovetsteshuvothar008800/page/n282/mode/1up)
-
-
 ### Letter 18: Abraham Maimonides, The Wars of the Lord
+
+#### L18-52 (row 105, Sefaria 99, f. 19a)
+
+- **Hebrew:** יבוש
+- **Our English:** …n its grapes," etc., and in the Midrashim and the like; thus the words of Rav are found to disagree with that Midrash and the like. And we shall say to the one who cries out over that wine and the like—how it will dry up⚠52 and his hope in the World to Come will be lost to him: "What do you see that you rely on these? Rely on this!…
+- **Our note now:** From יבש, with the wine as subject (cf. Hosea 13:15, ויבוש מקורו, 'his spring shall dry up'); less likely from בוש, 'be put to shame', with the objector as subject.
+- **Links:** [reader](https://openseforim.org/iggerot-kenaot/letter-18.html#l105) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.99) · [scan, f. 19a](https://archive.org/details/ovetsteshuvothar008800/page/n292/mode/1up)
 
 #### L18-78 (row 131, Sefaria 100, f. 20b)
 
@@ -603,13 +593,6 @@ the question when you refer to it, and keep the question id (e.g. **L17-4**: let
 - **Our note now:** Possibly a descendant of R. Gershom Me'or ha-Golah, or a later French scholar of that name.
 - **Links:** [reader](https://openseforim.org/iggerot-kenaot/letter-18.html#l29) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.83) · [scan, f. 16b](https://archive.org/details/ovetsteshuvothar008800/page/n287/mode/1up)
 
-#### L18-52 (row 105, Sefaria 99, f. 19a)
-
-- **Hebrew:** יבוש
-- **Our English:** …n its grapes," etc., and in the Midrashim and the like; thus the words of Rav are found to disagree with that Midrash and the like. And we shall say to the one who cries out over that wine and the like—how it will dry up⚠52 and his hope in the World to Come will be lost to him: "What do you see that you rely on these? Rely on this!…
-- **Our note now:** Either 'dry up' (from יבש, referring to the wine) or 'be put to shame' (from בוש, referring to the person who cries out).
-- **Links:** [reader](https://openseforim.org/iggerot-kenaot/letter-18.html#l105) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.99) · [scan, f. 19a](https://archive.org/details/ovetsteshuvothar008800/page/n292/mode/1up)
-
 
 ### Letter 19: The ban of the exilarch Jesse ben Hezekiah of Damascus
 
@@ -622,23 +605,6 @@ the question when you refer to it, and keep the question id (e.g. **L17-4**: let
 
 
 ## D. Sense: phrases whose meaning, construction or word play is uncertain
-
-
-### Letter 10: The ban of Calatayud
-
-#### L10-2 (row 3, Sefaria 34, f. 6a)
-
-- **Hebrew:** אצילי ונבוני
-- **Our English:** And the Lord stirred up the spirit [cf. Haggai 1:14] of the nobles and men of understanding⚠2 to be zealous for the Lord's anointed, who is our lord and master, who enlightens our eyes [cf. Psalms 19:9] …
-- **Our note now:** Construct forms without a following noun; a word such as העם ('the people') or הזמן ('the age') has probably dropped out.
-- **Links:** [reader](https://openseforim.org/iggerot-kenaot/letter-10.html#l3) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.34) · [scan, f. 6a](https://archive.org/details/ovetsteshuvothar008800/page/n266/mode/1up)
-
-#### L10-11 (row 9, Sefaria 37, f. 6a)
-
-- **Hebrew:** ור' שלמה
-- **Our English:** …, the community of Lérida, have agreed with the agreement of the many holy communities around us, and by the commandment of the exalted rabbis and princes, the sages, our masters and rabbis Bahya ben Moses and R. Solomon⚠11—and they armed themselves and fought the battle of God alone, and believed in the Lord and in Moses His serva…
-- **Our note now:** Probably Solomon ibn al-Qustantini of Saragossa.
-- **Links:** [reader](https://openseforim.org/iggerot-kenaot/letter-10.html#l9) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.37) · [scan, f. 6a](https://archive.org/details/ovetsteshuvothar008800/page/n266/mode/1up)
 
 
 ## E. Corrections of the transcription to check on the scan
@@ -821,7 +787,6 @@ Each line: the word as transcribed, and our note. Please say only where the scan
 | L21-19 | מכם | Read חכם ('a sage'), a print error of מ for ח. | [reader](https://openseforim.org/iggerot-kenaot/letter-21.html#l24) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.151) · [scan, f. 23b](https://archive.org/details/ovetsteshuvothar008800/page/n301/mode/1up) |
 | L21-22 | אמרו | Read אמרי ('words of', as in Proverbs 16:24: צוף דבש אמרי נועם). | [reader](https://openseforim.org/iggerot-kenaot/letter-21.html#l26) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.151) · [scan, f. 24a](https://archive.org/details/ovetsteshuvothar008800/page/n302/mode/1up) |
 | L21-27 | אמונתו | Read אומנותו ('his trade/full-time occupation', as in b. Shabbat 11a: תורתו אומנותו), or a deliberate play on אמונה ('faith'). | [reader](https://openseforim.org/iggerot-kenaot/letter-21.html#l32) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.152) · [scan, f. 24a](https://archive.org/details/ovetsteshuvothar008800/page/n302/mode/1up) |
-| L21-28 | דריפתקא | Read דלוסקמא ('a case/chest') or דפתרא ('parchment'). | [reader](https://openseforim.org/iggerot-kenaot/letter-21.html#l32) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.152) · [scan, f. 24a](https://archive.org/details/ovetsteshuvothar008800/page/n302/mode/1up) |
 | L21-29 | גה | Read גם ('too, also'). | [reader](https://openseforim.org/iggerot-kenaot/letter-21.html#l33) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.152) · [scan, f. 24a](https://archive.org/details/ovetsteshuvothar008800/page/n302/mode/1up) |
 | L21-30 | היה | Read היו ('used to', plural). | [reader](https://openseforim.org/iggerot-kenaot/letter-21.html#l34) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.152) · [scan, f. 24a](https://archive.org/details/ovetsteshuvothar008800/page/n302/mode/1up) |
 | L21-31 | והיא | Read והיו ('and they used to'). | [reader](https://openseforim.org/iggerot-kenaot/letter-21.html#l34) · [Sefaria](https://www.sefaria.org/Iggerot_HaRambam%2C_Iggeret_Kanaut.152) · [scan, f. 24a](https://archive.org/details/ovetsteshuvothar008800/page/n302/mode/1up) |
