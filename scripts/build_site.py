@@ -215,7 +215,6 @@ def index_page(counts):
     page = HEAD.format(title="Iggerot Kena'ot, the letters of the Maimonidean controversy: Hebrew and English") + f"""<header class="home">
 <h1><i>Iggerot Kena'ot</i>: Letters of Zeal</h1>
 <p class="sub">The letters of the controversy over Maimonides' <i>Guide of the Perplexed</i>, 1232–c. 1290, with an English translation · <span lang="he" dir="rtl">אגרות קנאות</span></p>
-<p class="powered"><a href="https://www.sefaria.org/" title="The Hebrew text comes from the Sefaria library"><img src="powered-by-sefaria.png" alt="Powered by Sefaria" width="92" height="48"></a></p>
 </header>
 <article>
 {contents}
@@ -254,6 +253,7 @@ printed as the third part of <i>Kovetz Teshuvot ha-Rambam ve-Iggerotav</i> (Leip
 </ul>
 <p>All three are in copyright, and none was used for this translation. No other translation of the collection was found; this list can be incomplete.</p>
 </details>
+<p class="powered"><a href="https://www.sefaria.org/" title="The Hebrew text comes from the Sefaria library"><img src="powered-by-sefaria.png" alt="Powered by Sefaria" width="92" height="48"></a></p>
 </article>
 </body>
 </html>
