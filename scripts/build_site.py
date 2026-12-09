@@ -10,7 +10,6 @@ import csv
 import html
 import json
 import re
-import subprocess
 import sys
 from pathlib import Path
 
@@ -59,21 +58,9 @@ ABOUT = {
     20: "A short poem by a descendant of Maimonides",
     21: "An anonymous letter from an old manuscript on the second French agitation (c. 1290), with poems in praise of the *Guide*",
 }
-HEAD = """<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title}</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Hebrew:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/reader.css">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="/assets/os.css">
-<script src="/assets/os.js" defer></script>
-</head>
-<body>
-"""
+sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
+import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+HEAD = oslib.HEAD_OWN_CSS
 
 
 def folio(leaf):
@@ -277,7 +264,7 @@ def work_json(counts):
          "cite": "*Iggerot Kena'ot*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
          "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}",
          "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
-    (DOCS / "work.json").write_text(json.dumps(w, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    oslib.work_json(DOCS, w)
 
 
 def main():
@@ -292,8 +279,7 @@ def main():
     index_page(counts)
     work_json(counts)
     print(f"{len(LETTERS)} letter pages, {len(rows)} rows, {sum(c[1] for c in counts.values())} notes")
-    tool = ROOT.parent / "openseforim-site" / "tools" / "postbuild.py"
-    subprocess.run([sys.executable, str(tool), SLUG, str(DOCS)], check=True)
+    oslib.postbuild(SLUG, DOCS)
 
 
 if __name__ == "__main__":
