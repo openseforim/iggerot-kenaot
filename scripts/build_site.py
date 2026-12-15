@@ -58,8 +58,7 @@ ABOUT = {
     20: "A short poem by a descendant of Maimonides",
     21: "An anonymous letter from an old manuscript on the second French agitation (c. 1290), with poems in praise of the *Guide*",
 }
-sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
+from oskit import oslib  # noqa: E402  # the shared build kit (openseforim/kit, module oskit.oslib)
 HEAD = oslib.HEAD_OWN_CSS
 
 
@@ -194,8 +193,7 @@ to about one row.)</p>
 
 
 def index_page(counts):
-    sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
-    import toc
+    from oskit import toc  # the shared build kit (openseforim/kit, module oskit.toc)
     items = [{"href": f"letter-{li:02d}.html", "n": li, "title": e(LETTERS[li - 1][2])} for li in range(1, len(LETTERS) + 1)]
     contents = toc.render([{"title": None, "sections": [{"label": "", "items": items}]}])
     nrows = sum(c[0] for c in counts.values())
