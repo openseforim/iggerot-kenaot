@@ -1,15 +1,16 @@
 # *Iggerot Kena'ot* (אגרות קנאות), Letters of Zeal
 
-The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
-build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
-committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
-`py -3.13 -m pip install -e ../openseforim-kit`).
-
-**Read it online: <https://openseforim.org/iggerot-kenaot/>**
-
 The letters of the controversy over Maimonides' *Guide of the Perplexed* and *Book of Knowledge* (1230s, with later
 pieces from about 1290), as printed in *Kovetz Teshuvot ha-Rambam ve-Iggerotav*, part 3 (ed. A. Lichtenberg,
 Leipzig 1859). The Open Seforim reader gives the Hebrew with an open English translation.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/iggerot-kenaot](https://openseforim.org/iggerot-kenaot/)**
+
+- **Status:** Complete · 21 letters and documents
+- **Cite:** *Iggerot Kena'ot*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/iggerot-kenaot/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/iggerot-kenaot/issues) on this repository.
+<!-- end of top block -->
 
 ## Status (02-Dec-2026)
 
@@ -49,3 +50,10 @@ Paragraph numbers (§) are 0-based indexes of the Sefaria text (§52 = Sefaria "
 Translation and notes: CC BY-SA 4.0 (`LICENSE`). The Hebrew text is in the public domain. Translation by Gemini 4
 Argon (Google), from a brief by Claude (Anthropic), with the checks and the review of references by Claude; directed
 by Ezra Brand.
+
+## For developers
+
+The pages are built by GitHub Actions on every push and once a day (`.github/workflows/build.yml`, with the shared
+build kit [openseforim/kit](https://github.com/openseforim/kit)); `docs/*.html` and `docs/work.json` are not
+committed. To preview locally: `py -3.13 scripts/build_site.py` (needs the kit:
+`py -3.13 -m pip install -e ../openseforim-kit`).
