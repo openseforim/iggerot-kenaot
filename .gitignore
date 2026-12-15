@@ -5,3 +5,7 @@ research/ia_pages.json
 # model tests and the raw API responses (the unit files data/work/uNN.json are tracked)
 data/work/test/
 data/work/response_*.json
+
+# built by GitHub Actions (.github/workflows/build.yml), not committed
+docs/*.html
+docs/work.json
