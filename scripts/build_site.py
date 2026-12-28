@@ -260,7 +260,7 @@ def work_json(counts):
                           "scan_url": f"https://archive.org/details/{IA}"},
          "method": "Row-aligned Hebrew and English; biblical references checked against the Hebrew Bible.",
          "cite": "*Iggerot Kena'ot*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
-         "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}",
+         "url": f"https://openseforim.org/{SLUG}/", "repo": f"https://github.com/openseforim/{SLUG}", "doi": "10.5281/zenodo.25715821",
          "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
     oslib.work_json(DOCS, w)
 
